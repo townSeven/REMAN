@@ -3,4 +3,3 @@ nni-experiment/
 bert-base-uncased/
 Experiments/
 __pycache__/
-*.npy
